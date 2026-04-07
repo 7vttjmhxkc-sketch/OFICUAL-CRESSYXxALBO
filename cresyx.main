@@ -35,6 +35,14 @@ local function getDefaultConfig()
                 SkyboxLf = "rbxassetid://16553664042",
                 SkyboxRt = "rbxassetid://16553665766",
                 SkyboxUp = "rbxassetid://16553667750"
+             }, 
+             ["BlueRed"] = {
+                SkyboxBk = "rbxassetid://159454299", 
+                SkyboxDn = "rbxassetid://159454296",
+                SkyboxFt = "rbxassetid://81551553428680",
+                SkyboxLf = "rbxassetid://122271132142798", 
+                SkyboxRt = "rbxassetid://16553658937", 
+                SkyboxUp = "rbxassetid://16553660713"  
             },
             ["Aurora"] = {
                 SkyboxBk = "rbxassetid://128600713462148",
