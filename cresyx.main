@@ -19,72 +19,49 @@ end
 
 local function getDefaultConfig()
     return {
-         Skys = {
-    ["BlueRed"] = {
-        SkyboxBk = "rbxassetid://159454299",
-        SkyboxDn = "rbxassetid://159454296",
-        SkyboxFt = "rbxassetid://81551553428680",
-        SkyboxLf = "rbxassetid://122271132142798",
-        SkyboxRt = "rbxassetid://16553658937",
-        SkyboxUp = "rbxassetid://16553660713"
-    },
-    ["Neon Nebula"] = {
-        SkyboxBk = "rbxassetid://159454299",
-        SkyboxDn = "rbxassetid://159454296",
-        SkyboxFt = "rbxassetid://16553658937",
-        SkyboxLf = "rbxassetid://16553660713",
-        SkyboxRt = "rbxassetid://16553662144",
-        SkyboxUp = "rbxassetid://16553664042"
-    },
-    ["Aurora Borealis"] = {
-        SkyboxBk = "rbxassetid://128600713462148",
-        SkyboxDn = "rbxassetid://129205524771926",
-        SkyboxFt = "rbxassetid://91295549823939",
-        SkyboxLf = "rbxassetid://78049621027692",
-        SkyboxRt = "rbxassetid://97339481871314",
-        SkyboxUp = "rbxassetid://85412515491070"
-    },
-    ["Universe Thing"] = {
-        SkyboxBk = "rbxassetid://159454299",
-        SkyboxDn = "rbxassetid://159454296",
-        SkyboxFt = "rbxassetid://159454293",
-        SkyboxLf = "rbxassetid://159454286",
-        SkyboxRt = "rbxassetid://159454300",
-        SkyboxUp = "rbxassetid://159454288"
-    },
-    ["Purple Thing"] = {
-        SkyboxBk = "rbxassetid://16553658937",
-        SkyboxDn = "rbxassetid://16553660713",
-        SkyboxFt = "rbxassetid://16553662144",
-        SkyboxLf = "rbxassetid://16553664042",
-        SkyboxRt = "rbxassetid://16553665766",
-        SkyboxUp = "rbxassetid://16553667750"
-    },
-    ["Orange Sunset"] = {
-        SkyboxBk = "rbxassetid://75806894209584",
-        SkyboxDn = "rbxassetid://88955070832523",
-        SkyboxFt = "rbxassetid://137588397191887",
-        SkyboxLf = "rbxassetid://124955584991258",
-        SkyboxRt = "rbxassetid://140343245463200",
-        SkyboxUp = "rbxassetid://134383800716949"
-    },
-    ["Moonlight"] = {
-        SkyboxBk = "rbxassetid://116261899350523",
-        SkyboxDn = "rbxassetid://92257816837512",
-        SkyboxFt = "rbxassetid://108326981730305",
-        SkyboxLf = "rbxassetid://131834280163741",
-        SkyboxRt = "rbxassetid://99525277797873",
-        SkyboxUp = "rbxassetid://125425274451894"
-    },
-    ["Pink Vaporwave"] = {
-        SkyboxBk = "rbxassetid://120645164",
-        SkyboxDn = "rbxassetid://120645733",
-        SkyboxFt = "rbxassetid://120645152",
-        SkyboxLf = "rbxassetid://120645155",
-        SkyboxRt = "rbxassetid://120645158",
-        SkyboxUp = "rbxassetid://120645150"
-    }
-}
+        Skys = {
+            ["blueread"] = {
+                SkyboxBk = "rbxassetid://81551553428680",
+                SkyboxDn = "rbxassetid://81551553428680",
+                SkyboxFt = "rbxassetid://81551553428680",
+                SkyboxLf = "rbxassetid://81551553428680",
+                SkyboxRt = "rbxassetid://81551553428680",
+                SkyboxUp = "rbxassetid://81551553428680"
+            },
+            ["Purple Thing"] = {
+                SkyboxBk = "rbxassetid://16553658937",
+                SkyboxDn = "rbxassetid://16553660713",
+                SkyboxFt = "rbxassetid://16553662144",
+                SkyboxLf = "rbxassetid://16553664042",
+                SkyboxRt = "rbxassetid://16553665766",
+                SkyboxUp = "rbxassetid://16553667750"
+            },
+            ["Aurora"] = {
+                SkyboxBk = "rbxassetid://128600713462148",
+                SkyboxDn = "rbxassetid://129205524771926",
+                SkyboxFt = "rbxassetid://91295549823939",
+                SkyboxLf = "rbxassetid://78049621027692",
+                SkyboxRt = "rbxassetid://97339481871314",
+                SkyboxUp = "rbxassetid://85412515491070"
+            },
+            ["Orange"] = {
+                SkyboxBk = "rbxassetid://75806894209584",
+                SkyboxDn = "rbxassetid://88955070832523",
+                SkyboxFt = "rbxassetid://137588397191887",
+                SkyboxLf = "rbxassetid://124955584991258",
+                SkyboxRt = "rbxassetid://140343245463200",
+                SkyboxUp = "rbxassetid://134383800716949"
+            },
+            ["Moonlight"] = {
+                SkyboxBk = "rbxassetid://116261899350523",
+                SkyboxDn = "rbxassetid://92257816837512",
+                SkyboxFt = "rbxassetid://108326981730305",
+                SkyboxLf = "rbxassetid://131834280163741",
+                SkyboxRt = "rbxassetid://99525277797873",
+                SkyboxUp = "rbxassetid://125425274451894"
+            },
+            
+        },
         WeaponSkins = {
             Blood = { primary = "rbxassetid://122271132142798", secondary = "rbxassetid://87911546375139" },
             Gold = { primary = "rbxassetid://102006781490148", secondary = "rbxassetid://102006781490148" },
@@ -119,7 +96,7 @@ local function getDefaultConfig()
     }
 end
 
-if not isfolder("cresyx") then
+if not isfolder("cresyxXalbo") then
     makefolder("Better Eh")
 end
 
