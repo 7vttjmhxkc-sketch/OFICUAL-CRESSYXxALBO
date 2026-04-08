@@ -21,8 +21,8 @@ local function getDefaultConfig()
     return {
         Skys = {
             ["bloudred"] = {
-                SkyboxBk = "rbxassetid://108929045660200",
-                SkyboxDn = "rbxassetid://78646480540009",
+                SkyboxBk = "rbxassetid://126944775797063",
+                SkyboxDn = "rbxassetid://94190734796082",
                 SkyboxFt = "rbxassetid://90546017435179",
                 SkyboxLf = "rbxassetid://109838453114563",
                 SkyboxRt = "rbxassetid://94190734796082",
@@ -96,7 +96,7 @@ local function getDefaultConfig()
     }
 end
 
-if not isfolder("cresyxXalbo") then
+if not isfolder("Better Eh") then
     makefolder("Better Eh")
 end
 
@@ -117,9 +117,9 @@ GearSkins = config.GearSkins
 CustomSounds = config.CustomSounds
 
 local Window = WindUI:CreateWindow({
-    Title = "cresyxXalbo",
+    Title = "Skynova",
     Icon = "crown",
-    Author = "by cresyx",
+    Author = "by cresyx and albo",
     Folder = "BetterEH",
     Resizable = false,
 })
@@ -232,12 +232,12 @@ info:Select()
 
 info:Paragraph({
     Title = "Über dieses Script",
-    Desc = "Kein Cheat – nur zur Verbesserung von EH und für Cosmetics.\n\nAchtung: Wird weiterverkauft. Der offizielle Discord heißt 'cresyxXalbo'.",
+    Desc = "Kein Cheat – nur zur Verbesserung von EH und für Cosmetics.\n\nAchtung: Wird weiterverkauft. Der offizielle Discord heißt 'Skynova'.",
     Color = "Red",
     Buttons = {
         {
             Icon = "link",
-            Title = "cresyxXalbo Discord",
+            Title = "BetterEH Discord",
             Callback = function()
                 local invite = game:HttpGet("")
                 if setclipboard then
@@ -250,12 +250,12 @@ info:Paragraph({
 
 info:Paragraph({
     Title = "About This Script",
-    Desc = "Not a cheat – made to improve EH and add cosmetics.\n\nWarning: Being resold. Official Discord is 'cresyxXalbo'.",
+    Desc = "Not a cheat – made to improve EH and add cosmetics.\n\nWarning: Being resold. Official Discord is 'Skynova'.",
     Color = "Red",
     Buttons = {
         {
             Icon = "link",
-            Title = "Join cresyxXalbo",
+            Title = "Join BetterEH",
             Callback = function()
                 local invite = game:HttpGet("")
                 if setclipboard then
