@@ -20,13 +20,13 @@ end
 local function getDefaultConfig()
     return {
         Skys = {
-            ["blueread"] = {
-                SkyboxBk = "rbxassetid://81551553428680",
-                SkyboxDn = "rbxassetid://81551553428680",
-                SkyboxFt = "rbxassetid://81551553428680",
-                SkyboxLf = "rbxassetid://81551553428680",
-                SkyboxRt = "rbxassetid://81551553428680",
-                SkyboxUp = "rbxassetid://81551553428680"
+            ["bloudred"] = {
+                SkyboxBk = "rbxassetid://108929045660200",
+                SkyboxDn = "rbxassetid://78646480540009",
+                SkyboxFt = "rbxassetid://90546017435179",
+                SkyboxLf = "rbxassetid://109838453114563",
+                SkyboxRt = "rbxassetid://94190734796082",
+                SkyboxUp = "rbxassetid://126944775797063"
             },
             ["Purple Thing"] = {
                 SkyboxBk = "rbxassetid://16553658937",
