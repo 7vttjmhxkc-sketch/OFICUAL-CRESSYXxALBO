@@ -237,7 +237,7 @@ info:Paragraph({
     Buttons = {
         {
             Icon = "link",
-            Title = "BetterEH Discord",
+            Title = "skynova Discord",
             Callback = function()
                 local invite = game:HttpGet("")
                 if setclipboard then
@@ -255,7 +255,7 @@ info:Paragraph({
     Buttons = {
         {
             Icon = "link",
-            Title = "Join BetterEH",
+            Title = "Join skynova",
             Callback = function()
                 local invite = game:HttpGet("")
                 if setclipboard then
